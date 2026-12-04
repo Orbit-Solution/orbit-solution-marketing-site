@@ -83,12 +83,11 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       { title: "OrbitNext ERP" },
       { name: "description", content: "Smart Cloud ERP & Business Management by Orbit Solution" },
-      { name: "author", content: "Lovable" },
+      { name: "author", content: "Orbit Solution" },
       { property: "og:title", content: "OrbitNext ERP" },
       { property: "og:description", content: "Smart Cloud ERP & Business Management by Orbit Solution" },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:site", content: "@Lovable" },
     ],
     links: [
       {
